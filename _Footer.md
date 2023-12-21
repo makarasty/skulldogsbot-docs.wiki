@@ -1,1 +1,1 @@
-[asd](https://google.com/)
+[Modifiers](https://github.com/makarasty/skulldogsbot-docs/wiki/Modifiers)

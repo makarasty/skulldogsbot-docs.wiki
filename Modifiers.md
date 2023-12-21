@@ -10,6 +10,8 @@
 <br><br>
 `{user-created-at}` - `[string]`, Дата создания аккаунта пользователя.
 <br><br>
+`{user-created-timestamp}` - `[string]`, Дата создания аккаунта пользователя в формате Discord.
+<br><br>
 `{user-default-avatar}` - `[url]`, Базовый аватар пользователя Discord с логотипом Discord.
 <br><br>
 `{user-discriminator}` - `[sint | 0]`, Если полный тег пользователя — MaKarastY#6177, то user-discriminator будет 6177, иначе если тег пользователя MaKarastY вернет 0. 

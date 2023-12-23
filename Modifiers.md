@@ -130,6 +130,27 @@
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
 <br><br><br>
+`{member-bannable}` - `[]`,
+`{member-kickable}` - `[]`,
+`{member-manageable}` - `[]`,
+`{member-moderatable}` - `[]`,
+`{member-pending}` - `[]`,
+`{member-nickname}` - `[]`,
+`{member-id}` - `[]`,
+`{member-joined-at}` - `[]`,
+`{member-joined-timestamp}` - `[]`,
+`{member-boost-at}` - `[]`,
+`{member-boost-timestamp}` - `[]`,
+`{member-communication-disabled-at}` - `[]`,
+`{member-communication-disabled-timestamp}` - `[]`,
+`{member-display-color}` - `[]`,
+`{member-display-name}` - `[]`,
+`{member-mention}` - `[]`,
+`{member-presence}` - `[]`,
+`{member-roles-count}` - `[]`,
+`{member-in-voice}` - `[]`,
+`member-static-avatar-x[256]` - `[]`,
+`member-dynamic-avatar-x[256]` - `[]`,
 </details>
 <details>
 <summary>Bot</summary>

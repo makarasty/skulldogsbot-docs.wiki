@@ -51,80 +51,78 @@
 [banner3](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner3), 
 [banner4](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner4)
 <br><br><br>
-`{guild-afk-channel}` - `[string]`,
+`{guild-afk-channel}` - `[string]`, Возвращает `<@{channelId}>` что является упоминаниям канала в который будит перекинут пользователь после неактивности в голосовом канале 
 <br><br>
-`{guild-application}` - `[✅ | ❌]`,
+`{guild-application}` - `[✅ | ❌]`, Создана ли эта гильдия с помощью бота Discord?
 <br><br>
-`{guild-approximate-members-count}` - `[int]`,
+`{guild-approximate-members-count}` - `[int]`, Примерное количество участников сервера, полезно для того чтоб понять какого размера эта гильдия
 <br><br>
-`{guild-approximate-presences-count}` - `[int]`,
+`{guild-approximate-presences-count}` - `[int]`, Примерное количество участников сервера в сети, полезно для того чтоб понять какого размера эта гильдия
 <br><br>
-`{guild-available}` - `[✅ | ❌]`,
+`{guild-available}` - `[✅ | ❌]`, Смог ли бот получить доступ к этой гильдии
 <br><br>
-`{guild-bans-count}` - `[int]`,
+`{guild-bans-count}` - `[int]`, Количество всех банов
 <br><br>
-`{guild-channel-count}` - `[int]`,
+`{guild-channel-count}` - `[int]`, Количество всех каналов 
 <br><br>
-`{guild-threads-count}` - `[int]`,
+`{guild-threads-count}` - `[int]`, Количество всех веток
 <br><br>
-`{guild-commands-count}` - `[int]`,
+`{guild-commands-count}` - `[int]`, Количество всех команд 
 <br><br>
-`{guild-emojis-count}` - `[sint]`,
+`{guild-emojis-count}` - `[sint]`, Количество всех эмодзи
 <br><br>
-`{guild-roles-count}` - `[sint]`,
+`{guild-roles-count}` - `[sint]`, Количество всех ролей
 <br><br>
-`{guild-stickers-count}` - `[sint]`,
+`{guild-stickers-count}` - `[sint]`, Количество всех стикеров
 <br><br>
-`{guild-created-at}` - `[string]`,
+`{guild-created-at}` - `[string]`, Дата создания гильдии.
 <br><br>
-`{guild-created-timestamp}` - `[string]`,
+`{guild-created-timestamp}` - `[string]`, Дата создания гильдии в формате Discord.
 <br><br>
-`{guild-description}` - `[string]`,
+`{guild-description}` - `[string]`, Описания гильдии
 <br><br>
-`{guild-invites-count}` - `[int]`,
+`{guild-invites-count}` - `[int]`, Количество созданных приглашений 
 <br><br>
-`{guild-member-count}` - `[int]`,
+`{guild-member-count}` - `[int]`, Точное количество участников сервера на данный момент
 <br><br>
-`{guild-users-count}` - `[int]`,
+`{guild-users-count}` - `[int]`, Точное количество пользователей на сервере на данный момент
 <br><br>
-`{guild-bots-count}` - `[int]`,
+`{guild-bots-count}` - `[int]`, Точное количество ботов на сервере на данный момент
 <br><br>
-`{guild-premium-subscription-count}` - `[sint]`,
+`{guild-premium-subscription-count}` - `[sint]`, Сколько усилений на данный момент есть у гильдии
 <br><br>
-`{guild-vanity-URL-uses}` - `[int]`,
+`{guild-vanity-URL-uses}` - `[int]`, Столько раз было использовано уникальное приглашения (если есть)
 <br><br>
-`{guild-users-presence-offline}` - `[int]`,
+`{guild-users-presence-offline}` - `[int]`, Количество пользователей статус которых - Оффлайн
 <br><br>
-`{guild-users-presence-online}` - `[int]`,
+`{guild-users-presence-online}` - `[int]`, Количество пользователей статус которых - Онлайн
 <br><br>
-`{guild-users-presence-idle}` - `[int]`,
+`{guild-users-presence-idle}` - `[int]`, Количество пользователей статус которых - Не активнен
 <br><br>
-`{guild-users-presence-dnd}` - `[int]`,
+`{guild-users-presence-dnd}` - `[int]`, Количество пользователей статус которых - Не беспокоить
 <br><br>
-`{guild-bots-presence-offline}` - `[int]`,
+`{guild-bots-presence-offline}` - `[int]`, Количество ботов статус которых - Оффлайн
 <br><br>
-`{guild-bots-presence-online}` - `[int]`,
+`{guild-bots-presence-online}` - `[int]`, Количество ботов статус которых - Онлайн
 <br><br>
-`{guild-bots-presence-idle}` - `[int]`,
+`{guild-bots-presence-idle}` - `[int]`, Количество ботов статус которых - Не активен
 <br><br>
-`{guild-bots-presence-dnd}` - `[int]`,
+`{guild-bots-presence-dnd}` - `[int]`, Количество ботов статус которых - Не беспокоить 
 <br><br>
-`{guild-mention}` - `[string]`,
+`{guild-id}` - `[string]`, Id гильдии
 <br><br>
-`{guild-id}` - `[string]`,
+`{guild-banner-[shield]}` - `[url | NullImg]`, Баннер, в котором находиться бытования информация о гильдии, в зависимости от типа
 <br><br>
-`{guild-banner-[shield]}` - `[url | NullImg]`,
+`guild-dynamic-splash-x[256]` - `[url | NullImg]`, Анимированный splash
 <br><br>
-`guild-dynamic-splash-x[256]` - `[url | NullImg]`,
+`guild-static-splash-x[256]` - `[url | NullImg]`, Статичный splash
 <br><br>
-`guild-static-splash-x[256]` - `[url | NullImg]`,
+`guild-dynamic-banner-x[256]` - `[url | NullImg]`, Анимированный баннер
 <br><br>
-`guild-dynamic-banner-x[256]` - `[url | NullImg]`,
+`guild-static-banner-x[256]` - `[url | NullImg]`, Статичный баннер
 <br><br>
-`guild-static-banner-x[256]` - `[url | NullImg]`,
+`guild-dynamic-icon-x[256]` - `[url | NullImg]`, Анимированная иконка
 <br><br>
-`guild-dynamic-icon-x[256]` - `[url | NullImg]`,
-<br><br>
-`guild-static-icon-x[256]` - `[url | NullImg]`,
+`guild-static-icon-x[256]` - `[url | NullImg]`, Статичная иконка
 
 </details>

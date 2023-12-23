@@ -198,23 +198,23 @@
 <br><br>
 `{bot-ping}` - `[sint]`,
 <br><br>
-`{bot-memory-heap}` - `[string]`,
+`{bot-memory-heap}` - `[string]`, Количество оперативной памяти используемой ботом
 <br><br>
-`{bot-memory-rrs}` - `[string]`,
+`{bot-memory-rrs}` - `[string]`, Количество оперативной памяти зарезервированной процессом бота
 <br><br>
-`{bot-memory-free}` - `[string]`,
+`{bot-memory-free}` - `[string]`, Количество свободной оперативной памяти 
 
 </details>
 <details>
 <summary>Role</summary>
 
-`{role-everyone-id}` - `[string]`,
+`{role-everyone-id}` - `[string]`, ID роли everyone, используется для задания прав для всех пользователей в гильдии
 <br><br>
-`{role-highest-id}` - `[string]`,
+`{role-highest-id}` - `[string]`, ID роли которая находиться веще всех в списке ролей сервера
 <br><br>
-`{role-premium-subscriber-id}` - `[string]`,
+`{role-premium-subscriber-id}` - `[string]`, ID роли которая будит выдана участнику при бусте сервера
 <br><br>
-`{role-[${roleId}]-count}` - `[int]`,
+`{role-[{roleId}]-count}` - `[int]`, Количество участников с определенной ролью например: `{role-[1090928583482036275]-count}` замениться на `3`, потому что участников с ролью ID которой `1090928583482036275` равно `3` на момент переинициализации данной функции.
 </details>
 <details>
 <summary>Permissions : Role</summary>

@@ -131,25 +131,44 @@
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
 <br><br><br>
 `{member-bannable}` - `[]`,
+<br><br>
 `{member-kickable}` - `[]`,
+<br><br>
 `{member-manageable}` - `[]`,
-`{member-moderatable}` - `[]`,
+<br><br>`{member-moderatable}` - `[]`,
+<br><br>
 `{member-pending}` - `[]`,
+<br><br>
 `{member-nickname}` - `[]`,
+<br><br>
 `{member-id}` - `[]`,
+<br><br>
 `{member-joined-at}` - `[]`,
+<br><br>
 `{member-joined-timestamp}` - `[]`,
+<br><br>
 `{member-boost-at}` - `[]`,
+<br><br>
 `{member-boost-timestamp}` - `[]`,
+<br><br>
 `{member-communication-disabled-at}` - `[]`,
+<br><br>
 `{member-communication-disabled-timestamp}` - `[]`,
+<br><br>
 `{member-display-color}` - `[]`,
+<br><br>
 `{member-display-name}` - `[]`,
+<br><br>
 `{member-mention}` - `[]`,
+<br><br>
 `{member-presence}` - `[]`,
+<br><br>
 `{member-roles-count}` - `[]`,
+<br><br>
 `{member-in-voice}` - `[]`,
+<br><br>
 `member-static-avatar-x[256]` - `[]`,
+<br><br>
 `member-dynamic-avatar-x[256]` - `[]`,
 </details>
 <details>

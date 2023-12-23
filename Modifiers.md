@@ -131,6 +131,7 @@
 
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
+<br><br><br>
 
 </details>
 <details>
@@ -138,5 +139,36 @@
 
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
+
+<br><br><br>
+`{bot-network-status}` - `[]`,
+<br><br>
+`{bot-started-at}` - `[]`,
+<br><br>
+`{bot-started-timestamp}` - `[]`,
+<br><br>
+`{bot-music-players}` - `[]`,
+<br><br>
+`{bot-guilds-configs-count}` - `[]`,
+<br><br>
+`{bot-commands-count}` - `[]`,
+<br><br>
+`{bot-users-count}` - `[]`,
+<br><br>
+`{bot-emojis-count}` - `[]`,
+<br><br>
+`{bot-channels-count}` - `[]`,
+<br><br>
+`{bot-guilds-count}` - `[]`,
+<br><br>
+`{bot-coldowns-count}` - `[]`,
+<br><br>
+`{bot-ping}` - `[]`,
+<br><br>
+`{bot-memory-heap}` - `[]`,
+<br><br>
+`{bot-memory-rrs}` - `[]`,
+<br><br>
+`{bot-memory-free}` - `[]`,
 
 </details>

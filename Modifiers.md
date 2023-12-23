@@ -37,7 +37,6 @@
 `{user-static-banner-[x256]}` - `[url | NullImg]`, Статичный баннер пользователя.
 <br><br>
 `{user-dynamic-banner-[x256]}` - `[url | NullImg]`, Анимированный баннер пользователя.
-
 </details>
 <details>
 <summary>Guild</summary>
@@ -124,7 +123,6 @@
 `guild-dynamic-icon-x[256]` - `[url | NullImg]`, Анимированная иконка
 <br><br>
 `guild-static-icon-x[256]` - `[url | NullImg]`, Статичная иконка
-
 </details>
 <details>
 <summary>Member</summary>
@@ -132,14 +130,12 @@
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
 <br><br><br>
-
 </details>
 <details>
 <summary>Bot</summary>
 
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
-
 <br><br><br>
 `{bot-network-status}` - `[]`,
 <br><br>

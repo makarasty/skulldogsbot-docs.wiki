@@ -112,17 +112,17 @@
 <br><br>
 `{guild-banner-[shield]}` - `[url | NullImg]`, Баннер, в котором находиться бытования информация о гильдии, в зависимости от типа
 <br><br>
-`guild-dynamic-splash-x[256]` - `[url | NullImg]`, Анимированный splash
+`{guild-dynamic-splash-x[256]}` - `[url | NullImg]`, Анимированный splash
 <br><br>
-`guild-static-splash-x[256]` - `[url | NullImg]`, Статичный splash
+`{guild-static-splash-x[256]}` - `[url | NullImg]`, Статичный splash
 <br><br>
-`guild-dynamic-banner-x[256]` - `[url | NullImg]`, Анимированный баннер
+`{guild-dynamic-banner-x[256]}` - `[url | NullImg]`, Анимированный баннер
 <br><br>
-`guild-static-banner-x[256]` - `[url | NullImg]`, Статичный баннер
+`{guild-static-banner-x[256]}` - `[url | NullImg]`, Статичный баннер
 <br><br>
-`guild-dynamic-icon-x[256]` - `[url | NullImg]`, Анимированная иконка
+`{guild-dynamic-icon-x[256]}` - `[url | NullImg]`, Анимированная иконка
 <br><br>
-`guild-static-icon-x[256]` - `[url | NullImg]`, Статичная иконка
+`{guild-static-icon-x[256]}` - `[url | NullImg]`, Статичная иконка
 </details>
 <details>
 <summary>Member</summary>
@@ -130,83 +130,91 @@
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
 <br><br><br>
-`{member-bannable}` - `[]`,
+`{member-bannable}` - `[✅ | ❌]`,
 <br><br>
-`{member-kickable}` - `[]`,
+`{member-kickable}` - `[✅ | ❌]`,
 <br><br>
-`{member-manageable}` - `[]`,
-<br><br>`{member-moderatable}` - `[]`,
+`{member-manageable}` - `[✅ | ❌]`,
 <br><br>
-`{member-pending}` - `[]`,
+{member-moderatable}` - `[✅ | ❌]`,
 <br><br>
-`{member-nickname}` - `[]`,
+`{member-pending}` - `[✅ | ❌]`,
 <br><br>
-`{member-id}` - `[]`,
+`{member-nickname}` - `[string]`,
 <br><br>
-`{member-joined-at}` - `[]`,
+`{member-id}` - `[string]`,
 <br><br>
-`{member-joined-timestamp}` - `[]`,
+`{member-joined-at}` - `[string]`,
 <br><br>
-`{member-boost-at}` - `[]`,
+`{member-joined-timestamp}` - `[string]`,
 <br><br>
-`{member-boost-timestamp}` - `[]`,
+`{member-boost-at}` - `[string]`,
 <br><br>
-`{member-communication-disabled-at}` - `[]`,
+`{member-boost-timestamp}` - `[string]`,
 <br><br>
-`{member-communication-disabled-timestamp}` - `[]`,
+`{member-communication-disabled-at}` - `[string]`,
 <br><br>
-`{member-display-color}` - `[]`,
+`{member-communication-disabled-timestamp}` - `[string]`,
 <br><br>
-`{member-display-name}` - `[]`,
+`{member-display-color}` - `[string]`,
 <br><br>
-`{member-mention}` - `[]`,
+`{member-display-name}` - `[string]`,
 <br><br>
-`{member-presence}` - `[]`,
+`{member-mention}` - `[string]`,
 <br><br>
-`{member-roles-count}` - `[]`,
+`{member-presence}` - `[string]`,
 <br><br>
-`{member-in-voice}` - `[]`,
+`{member-roles-count}` - `[sint]`,
 <br><br>
-`member-static-avatar-x[256]` - `[]`,
+`{member-in-voice}` - `[✅ | ❌]`,
 <br><br>
-`member-dynamic-avatar-x[256]` - `[]`,
+`{member-static-avatar-x[256]}` - `[url | NullImg]`,
+<br><br>
+`{member-dynamic-avatar-x[256]}` - `[url | NullImg]`,
 </details>
 <details>
 <summary>Bot</summary>
-`{bot-network-status}` - `[]`,
+`{bot-network-status}` - `[string]`,
 <br><br>
-`{bot-started-at}` - `[]`,
+`{bot-started-at}` - `[string]`,
 <br><br>
-`{bot-started-timestamp}` - `[]`,
+`{bot-started-timestamp}` - `[string]`,
 <br><br>
-`{bot-music-players}` - `[]`,
+`{bot-music-players}` - `[sint]`,
 <br><br>
-`{bot-guilds-configs-count}` - `[]`,
+`{bot-guilds-configs-count}` - `[int]`,
 <br><br>
-`{bot-commands-count}` - `[]`,
+`{bot-commands-count}` - `[sint]`,
 <br><br>
-`{bot-users-count}` - `[]`,
+`{bot-users-count}` - `[int]`,
 <br><br>
-`{bot-emojis-count}` - `[]`,
+`{bot-emojis-count}` - `[int]`,
 <br><br>
-`{bot-channels-count}` - `[]`,
+`{bot-channels-count}` - `[int]`,
 <br><br>
-`{bot-guilds-count}` - `[]`,
+`{bot-guilds-count}` - `[sint]`,
 <br><br>
-`{bot-coldowns-count}` - `[]`,
+`{bot-coldowns-count}` - `[int]`,
 <br><br>
-`{bot-ping}` - `[]`,
+`{bot-ping}` - `[sint]`,
 <br><br>
-`{bot-memory-heap}` - `[]`,
+`{bot-memory-heap}` - `[string]`,
 <br><br>
-`{bot-memory-rrs}` - `[]`,
+`{bot-memory-rrs}` - `[string]`,
 <br><br>
-`{bot-memory-free}` - `[]`,
+`{bot-memory-free}` - `[string]`,
 
 </details>
 <details>
 <summary>Role</summary>
 
+`{role-everyone-id}` - `[string]`,
+<br><br>
+`{role-highest-id}` - `[string]`,
+<br><br>
+`{role-premium-subscriber-id}` - `[string]`,
+<br><br>
+`{role-[${roleId}]-count}` - `[int]`,
 </details>
 <details>
 <summary>Permissions : Role</summary>

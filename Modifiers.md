@@ -173,10 +173,6 @@
 </details>
 <details>
 <summary>Bot</summary>
-
-### Возможное качество изображений:
-`16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
-<br><br><br>
 `{bot-network-status}` - `[]`,
 <br><br>
 `{bot-started-at}` - `[]`,
@@ -206,5 +202,13 @@
 `{bot-memory-rrs}` - `[]`,
 <br><br>
 `{bot-memory-free}` - `[]`,
+
+</details>
+<details>
+<summary>Role</summary>
+
+</details>
+<details>
+<summary>Permissions</summary>
 
 </details>

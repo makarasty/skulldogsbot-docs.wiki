@@ -209,6 +209,6 @@
 
 </details>
 <details>
-<summary>Permissions</summary>
+<summary>Permissions : Role</summary>
 
 </details>

@@ -1,5 +1,5 @@
 
-### Полезное
+## Полезное
 - Если вы видите информацию в `[]` это значит что **вы можете её редактировать** для того чтоб получить нужный результат!
 - Например: `{user-dynamic-banner-x[256]}` - Вернет **ссылку** на картинку в качестве `265x256`,
 - Но можно и больше вплоть до `4096x4096` следуя примеру:
@@ -7,8 +7,9 @@
 - Все доступные размеры картинок:
 - `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - Обычно **советуется** использовать `128` для маленьких и `256`+ для больших.
 
+## Modifiers
 <details>
-<summary>User</summary>
+<summary>User - Пользователь</summary>
 
 `{user-accent-color}` - `[string | #7289DA]`, Возвращает шестнадцатеричное значение цвета акцента для пользователя Discord, если таковой имеется. Цвет акцента — это цвет, который пользователи могут установить в качестве визуального акцента своего профиля в Discord.
 <br><br>
@@ -45,7 +46,7 @@
 `{user-dynamic-banner-[x256]}` - `[url | NullImg]`, Анимированный баннер пользователя.
 </details>
 <details>
-<summary>Guild</summary>
+<summary>Guild - Гильдия</summary>
 
 ### Все доступные типы guild banner:
 [shield](https://discord.com/api/guilds/81384788765712384/widget.png?style=shield), 
@@ -129,7 +130,7 @@
 `{guild-static-icon-x[256]}` - `[url | NullImg]`, Статичная иконка.
 </details>
 <details>
-<summary>Member</summary>
+<summary>Member - Участник сервера</summary>
 
 `{member-bannable}` - `[✅ | ❌]`, Есть ли у бота возможность заблокировать пользователя.
 <br><br>
@@ -175,7 +176,7 @@
 
 </details>
 <details>
-<summary>Bot</summary>
+<summary>Bot - Сам бот</summary>
 
 `{bot-network-status}` - `[string]`, Статус подключения бота к discord API
 <br><br>
@@ -209,7 +210,7 @@
 
 </details>
 <details>
-<summary>Role</summary>
+<summary>Role - Роль с гильдии</summary>
 
 `{role-everyone-id}` - `[string]`, ID роли everyone, используется для задания прав для всех пользователей в гильдии
 <br><br>
@@ -220,6 +221,6 @@
 `{role-[{roleId}]-count}` - `[int]`, Количество участников с определенной ролью например: `{role-[1090928583482036275]-count}` замениться на `3`, потому что участников с ролью ID которой `1090928583482036275` равно `3` на момент переинициализации данной функции.
 </details>
 <details>
-<summary>Permissions : Role</summary>
+<summary>Permissions : Role - Настройки доступа</summary>
 
 </details>

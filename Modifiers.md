@@ -175,6 +175,7 @@
 </details>
 <details>
 <summary>Bot</summary>
+
 `{bot-network-status}` - `[string]`, Статус подключения бота к discord API
 <br><br>
 `{bot-started-at}` - `[string]`, Время когда бот начал работать, или последний раз был reinitialize, в формате строки.

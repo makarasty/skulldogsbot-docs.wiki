@@ -50,79 +50,79 @@
 [banner3](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner3), 
 [banner4](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner4)
 <br><br><br>
-`{guild-afk-channel}` - `[string]`, Возвращает `<@{channelId}>` что является упоминаниям канала в который будит перекинут пользователь после неактивности в голосовом канале 
+`{guild-afk-channel}` - `[string]`, Возвращает `<@{channelId}>` что является упоминаниям канала в который будит перекинут пользователь после неактивности в голосовом канале.
 <br><br>
 `{guild-application}` - `[✅ | ❌]`, Создана ли эта гильдия с помощью бота Discord?
 <br><br>
-`{guild-approximate-members-count}` - `[int]`, Примерное количество участников сервера, полезно для того чтоб понять какого размера эта гильдия
+`{guild-approximate-members-count}` - `[int]`, Примерное количество участников сервера, полезно для того чтоб понять какого размера эта гильдия.
 <br><br>
-`{guild-approximate-presences-count}` - `[int]`, Примерное количество участников сервера в сети, полезно для того чтоб понять какого размера эта гильдия
+`{guild-approximate-presences-count}` - `[int]`, Примерное количество участников сервера в сети, полезно для того чтоб понять какого размера эта гильдия.
 <br><br>
-`{guild-available}` - `[✅ | ❌]`, Смог ли бот получить доступ к этой гильдии
+`{guild-available}` - `[✅ | ❌]`, Смог ли бот получить доступ к этой гильдии.
 <br><br>
-`{guild-bans-count}` - `[int]`, Количество всех банов
+`{guild-bans-count}` - `[int]`, Количество всех банов.
 <br><br>
-`{guild-channel-count}` - `[int]`, Количество всех каналов 
+`{guild-channel-count}` - `[int]`, Количество всех каналов.
 <br><br>
-`{guild-threads-count}` - `[int]`, Количество всех веток
+`{guild-threads-count}` - `[int]`, Количество всех веток.
 <br><br>
-`{guild-commands-count}` - `[int]`, Количество всех команд 
+`{guild-commands-count}` - `[int]`, Количество всех команд.
 <br><br>
-`{guild-emojis-count}` - `[sint]`, Количество всех эмодзи
+`{guild-emojis-count}` - `[sint]`, Количество всех эмодзи.
 <br><br>
-`{guild-roles-count}` - `[sint]`, Количество всех ролей
+`{guild-roles-count}` - `[sint]`, Количество всех ролей.
 <br><br>
-`{guild-stickers-count}` - `[sint]`, Количество всех стикеров
+`{guild-stickers-count}` - `[sint]`, Количество всех стикеров.
 <br><br>
 `{guild-created-at}` - `[string]`, Дата создания гильдии.
 <br><br>
 `{guild-created-timestamp}` - `[string]`, Дата создания гильдии в формате Discord.
 <br><br>
-`{guild-description}` - `[string]`, Описания гильдии
+`{guild-description}` - `[string]`, Описания гильдии.
 <br><br>
-`{guild-invites-count}` - `[int]`, Количество созданных приглашений 
+`{guild-invites-count}` - `[int]`, Количество созданных приглашений.
 <br><br>
-`{guild-member-count}` - `[int]`, Точное количество участников сервера на данный момент
+`{guild-member-count}` - `[int]`, Точное количество участников сервера на данный момент.
 <br><br>
-`{guild-users-count}` - `[int]`, Точное количество пользователей на сервере на данный момент
+`{guild-users-count}` - `[int]`, Точное количество пользователей на сервере на данный момент.
 <br><br>
-`{guild-bots-count}` - `[int]`, Точное количество ботов на сервере на данный момент
+`{guild-bots-count}` - `[int]`, Точное количество ботов на сервере на данный момент.
 <br><br>
-`{guild-premium-subscription-count}` - `[sint]`, Сколько усилений на данный момент есть у гильдии
+`{guild-premium-subscription-count}` - `[sint]`, Сколько усилений на данный момент есть у гильдии.
 <br><br>
-`{guild-vanity-URL-uses}` - `[int]`, Столько раз было использовано уникальное приглашения (если есть)
+`{guild-vanity-URL-uses}` - `[int]`, Столько раз было использовано уникальное приглашения (если есть).
 <br><br>
-`{guild-users-presence-offline}` - `[int]`, Количество пользователей статус которых - Оффлайн
+`{guild-users-presence-offline}` - `[int]`, Количество пользователей статус которых - `Оффлайн`.
 <br><br>
-`{guild-users-presence-online}` - `[int]`, Количество пользователей статус которых - Онлайн
+`{guild-users-presence-online}` - `[int]`, Количество пользователей статус которых - `Онлайн`.
 <br><br>
-`{guild-users-presence-idle}` - `[int]`, Количество пользователей статус которых - Не активнен
+`{guild-users-presence-idle}` - `[int]`, Количество пользователей статус которых - `Не активен`.
 <br><br>
-`{guild-users-presence-dnd}` - `[int]`, Количество пользователей статус которых - Не беспокоить
+`{guild-users-presence-dnd}` - `[int]`, Количество пользователей статус которых - `Не беспокоить`.
 <br><br>
-`{guild-bots-presence-offline}` - `[int]`, Количество ботов статус которых - Оффлайн
+`{guild-bots-presence-offline}` - `[int]`, Количество ботов статус которых - `Оффлайн`.
 <br><br>
-`{guild-bots-presence-online}` - `[int]`, Количество ботов статус которых - Онлайн
+`{guild-bots-presence-online}` - `[int]`, Количество ботов статус которых - `Онлайн`.
 <br><br>
-`{guild-bots-presence-idle}` - `[int]`, Количество ботов статус которых - Не активен
+`{guild-bots-presence-idle}` - `[int]`, Количество ботов статус которых - `Не активен`.
 <br><br>
-`{guild-bots-presence-dnd}` - `[int]`, Количество ботов статус которых - Не беспокоить 
+`{guild-bots-presence-dnd}` - `[int]`, Количество ботов статус которых - `Не беспокоить`.
 <br><br>
-`{guild-id}` - `[string]`, Id гильдии
+`{guild-id}` - `[string]`, Id гильдии.
 <br><br>
-`{guild-banner-[shield]}` - `[url | NullImg]`, Баннер, в котором находиться бытования информация о гильдии, в зависимости от типа
+`{guild-banner-[shield]}` - `[url | NullImg]`, Баннер, в котором находиться бытования информация о гильдии, в зависимости от типа.
 <br><br>
-`{guild-dynamic-splash-x[256]}` - `[url | NullImg]`, Анимированный splash
+`{guild-dynamic-splash-x[256]}` - `[url | NullImg]`, Анимированный splash.
 <br><br>
-`{guild-static-splash-x[256]}` - `[url | NullImg]`, Статичный splash
+`{guild-static-splash-x[256]}` - `[url | NullImg]`, Статичный splash.
 <br><br>
-`{guild-dynamic-banner-x[256]}` - `[url | NullImg]`, Анимированный баннер
+`{guild-dynamic-banner-x[256]}` - `[url | NullImg]`, Анимированный баннер.
 <br><br>
-`{guild-static-banner-x[256]}` - `[url | NullImg]`, Статичный баннер
+`{guild-static-banner-x[256]}` - `[url | NullImg]`, Статичный баннер.
 <br><br>
-`{guild-dynamic-icon-x[256]}` - `[url | NullImg]`, Анимированная иконка
+`{guild-dynamic-icon-x[256]}` - `[url | NullImg]`, Анимированная иконка.
 <br><br>
-`{guild-static-icon-x[256]}` - `[url | NullImg]`, Статичная иконка
+`{guild-static-icon-x[256]}` - `[url | NullImg]`, Статичная иконка.
 </details>
 <details>
 <summary>Member</summary>

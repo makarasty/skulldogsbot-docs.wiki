@@ -1,1 +1,1 @@
-## [Modifiers](https://github.com/makarasty/skulldogsbot-docs/wiki/Modifiers)
+## [Modifiers](https://github.com/makarasty/skulldogsbot-docs/wiki/Modifiers-Page)

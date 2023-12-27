@@ -130,79 +130,80 @@
 ### Возможное качество изображений:
 `16`, `32`, `64`, `128`, `256`, `512`, `1024`, `2048`, `4096` - То что идет после `x`, Обычно советуется использовать `256`.
 <br><br><br>
-`{member-bannable}` - `[✅ | ❌]`,
+`{member-bannable}` - `[✅ | ❌]`, Есть ли у бота возможность заблокировать пользователя.
 <br><br>
-`{member-kickable}` - `[✅ | ❌]`,
+`{member-kickable}` - `[✅ | ❌]`, Есть ли у бота возможность выкинуть пользователя.
 <br><br>
-`{member-manageable}` - `[✅ | ❌]`,
+`{member-manageable}` - `[✅ | ❌]`, Есть ли у бота возможность управлять пользователем.
 <br><br>
-{member-moderatable}` - `[✅ | ❌]`,
+{member-moderatable}` - `[✅ | ❌]`, Может ли пользователь модерировать других участников гильдии.
 <br><br>
-`{member-pending}` - `[✅ | ❌]`,
+`{member-pending}` - `[✅ | ❌]`, Прошел ли пользователь начальное меню при заходе в гильдию, если такое иметься.
 <br><br>
-`{member-nickname}` - `[string]`,
+`{member-nickname}` - `[string]`, Имя пользователя в гильдии.
 <br><br>
-`{member-id}` - `[string]`,
+`{member-id}` - `[string]`, Id пользователя в гильдии, (такое же как и обычное Id).
 <br><br>
-`{member-joined-at}` - `[string]`,
+`{member-joined-at}` - `[string]`, Время когда пользователь присоединился к участникам гильдии, в формате строки.
 <br><br>
-`{member-joined-timestamp}` - `[string]`,
+`{member-joined-timestamp}` - `[string]`, Время когда пользователь присоединился к участникам гильдии, в формате Discord.
 <br><br>
-`{member-boost-at}` - `[string]`,
+`{member-boost-at}` - `[string]`, Время когда пользователь присоединился к бустерам гильдии, (дал буст серверу), в формате строки.
 <br><br>
-`{member-boost-timestamp}` - `[string]`,
+`{member-boost-timestamp}` - `[string]`, Время когда пользователь присоединился к бустерам гильдии, (дал буст серверу), в формате Discord.
 <br><br>
-`{member-communication-disabled-at}` - `[string]`,
+`{member-communication-disabled-at}` - `[string]`, Время когда пользователь присоединился к аутсайдерам сервера у которых нету доступа к коммуникации на сервере (timeout), в формате строки.
 <br><br>
-`{member-communication-disabled-timestamp}` - `[string]`,
+`{member-communication-disabled-timestamp}` - `[string]`, Время когда пользователь присоединился к аутсайдерам сервера у которых нету доступа к коммуникации на сервере (timeout), в формате discord.
 <br><br>
-`{member-display-color}` - `[string]`,
+`{member-display-color}` - `[string | #7289DA]`, Отображаемый цвет пользователя на этом сервере, если такой иметься.
 <br><br>
-`{member-display-name}` - `[string]`,
+`{member-display-name}` - `[string]`, Отображаемое имя пользователя в гильдии.
 <br><br>
-`{member-mention}` - `[string]`,
+`{member-mention}` - `[string]`, Упоминания пользователя в формате `<@{memberId}>`.
 <br><br>
-`{member-presence}` - `[string]`,
+`{member-presence}` - `[✅ | ❌]`, Есть ли у пользователя какой-то статус?
 <br><br>
-`{member-roles-count}` - `[sint]`,
+`{member-roles-count}` - `[sint]`, Количество ролей которые есть у пользователя на этой гильдии.
 <br><br>
-`{member-in-voice}` - `[✅ | ❌]`,
+`{member-in-voice}` - `[✅ | ❌]`, Находиться ли пользователь на момент проверки в голосовом канале.
 <br><br>
-`{member-static-avatar-x[256]}` - `[url | NullImg]`,
+`{member-static-avatar-x[256]}` - `[url | NullImg]`, Статичный аватар который пользователь выбрал для этой гильдии.
 <br><br>
-`{member-dynamic-avatar-x[256]}` - `[url | NullImg]`,
+`{member-dynamic-avatar-x[256]}` - `[url | NullImg]`, Анимированный аватар который пользователь выбрал для этой гильдии.
+
 </details>
 <details>
 <summary>Bot</summary>
-`{bot-network-status}` - `[string]`,
+`{bot-network-status}` - `[string]`, Статус подключения бота к discord API
 <br><br>
-`{bot-started-at}` - `[string]`,
+`{bot-started-at}` - `[string]`, Время когда бот начал работать, или последний раз был reinitialize, в формате строки.
 <br><br>
-`{bot-started-timestamp}` - `[string]`,
+`{bot-started-timestamp}` - `[string]`, Время когда бот начал работать, или последний раз был reinitialize, в формате Discord.
 <br><br>
-`{bot-music-players}` - `[sint]`,
+`{bot-music-players}` - `[sint]`, Сколько проигрывателей музыки активно на момент проверки.
 <br><br>
-`{bot-guilds-configs-count}` - `[int]`,
+`{bot-guilds-configs-count}` - `[int]`, Количество гильдий для который созданная конфигурация.
 <br><br>
-`{bot-commands-count}` - `[sint]`,
+`{bot-commands-count}` - `[sint]`, Количество команд которые есть в боте.
 <br><br>
-`{bot-users-count}` - `[int]`,
+`{bot-users-count}` - `[int]`, Количество пользователей которые есть у бота, со всех гильдий.
 <br><br>
-`{bot-emojis-count}` - `[int]`,
+`{bot-emojis-count}` - `[int]`, Количество эмодзи которые есть у бота, со всех гильдий.
 <br><br>
-`{bot-channels-count}` - `[int]`,
+`{bot-channels-count}` - `[int]`, Количество каналов которые есть у бота, со всех гильдий.
 <br><br>
-`{bot-guilds-count}` - `[sint]`,
+`{bot-guilds-count}` - `[sint]`, Количество гильдий которые есть у бота.
 <br><br>
-`{bot-coldowns-count}` - `[int]`,
+`{bot-coldowns-count}` - `[int]`, Количество действий\сучностей которые находиться в задержке, например спам командами и т.д.
 <br><br>
-`{bot-ping}` - `[sint]`,
+`{bot-ping}` - `[sint]`, Задержка соединения бота с серверами Discord API.
 <br><br>
-`{bot-memory-heap}` - `[string]`, Количество оперативной памяти используемой ботом
+`{bot-memory-heap}` - `[string]`, Количество оперативной памяти используемой ботом.
 <br><br>
-`{bot-memory-rrs}` - `[string]`, Количество оперативной памяти зарезервированной процессом бота
+`{bot-memory-rrs}` - `[string]`, Количество оперативной памяти зарезервированной процессом бота.
 <br><br>
-`{bot-memory-free}` - `[string]`, Количество свободной оперативной памяти 
+`{bot-memory-free}` - `[string]`, Количество свободной оперативной памяти .
 
 </details>
 <details>

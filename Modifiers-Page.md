@@ -57,7 +57,7 @@
 [banner3](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner3), 
 [banner4](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner4)
 <br><br><br>
-`{guild-name}` - `[int]`, Имя гильдии.
+`{guild-name}` - `[int]`, Названия гильдии.
 <br><br>
 `{guild-acronym}` - `[int]`, Акроним гильдии.
 <br><br>

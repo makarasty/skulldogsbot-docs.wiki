@@ -31,15 +31,15 @@
 <br><br>
 `{user-mention}` - `[string]`, Возвращает `<@{userId}>` что является упоминаниям пользователя. 
 <br><br>
-`{user-static-avatar-[x256]}` - `[url | NullImg]`, Статичный аватар пользователя.
+`{user-static-avatar-x[256]}` - `[url | NullImg]`, Статичный аватар пользователя.
 <br><br>
-`{user-dynamic-avatar-[x256]}` - `[url | NullImg]`, Анимированный аватар пользователя.
+`{user-dynamic-avatar-x[256]}` - `[url | NullImg]`, Анимированный аватар пользователя.
 <br><br>
-`{user-avatar-decoration-[x256]}` - `[url | NullImg]`, Украшения аватара пользователя.
+`{user-avatar-decoration-x[256]}` - `[url | NullImg]`, Украшения аватара пользователя.
 <br><br>
-`{user-static-banner-[x256]}` - `[url | NullImg]`, Статичный баннер пользователя.
+`{user-static-banner-x[256]}` - `[url | NullImg]`, Статичный баннер пользователя.
 <br><br>
-`{user-dynamic-banner-[x256]}` - `[url | NullImg]`, Анимированный баннер пользователя.
+`{user-dynamic-banner-x[256]}` - `[url | NullImg]`, Анимированный баннер пользователя.
 <br><br>
 `{user-bot}` - `[✅ | ❌]`, Является ли пользователь ботом.
 <br><br>

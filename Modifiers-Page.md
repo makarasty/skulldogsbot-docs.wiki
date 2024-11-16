@@ -21,7 +21,7 @@
 <br><br>
 `{user-default-avatar}` - `[url]`, Базовый аватар пользователя Discord с логотипом Discord.
 <br><br>
-`{user-discriminator}` - `[sint | 0]`, Если полный тег пользователя — MaKarastY#6177, то user-discriminator будет 6177, иначе если тег пользователя MaKarastY вернет 0. 
+`{user-discriminator}` - `[sint | 0]`, Если полный тег пользователя — MaKarastY#6177, то user-discriminator будет 6177, иначе если тег пользователя MaKarastY вернет 0.
 <br><br>
 `{user-display-name}` - `[string]`, Имя пользователя отображаемое в профиле.
 <br><br>
@@ -29,7 +29,7 @@
 <br><br>
 `{user-tag}` - `[string]`, Тег пользователя.
 <br><br>
-`{user-mention}` - `[string]`, Возвращает `<@{userId}>` что является упоминаниям пользователя. 
+`{user-mention}` - `[string]`, Возвращает `<@{userId}>` что является упоминаниям пользователя.
 <br><br>
 `{user-static-avatar-x[256]}` - `[url | NullImg]`, Статичный аватар пользователя.
 <br><br>
@@ -46,15 +46,36 @@
 `{user-dm-channel}` - `[✅ | ❌]`, Открытье ли у пользователя личные сообщения с ботом.
 <br><br>
 `{user-system}` -  `[✅ | ❌]`, Является ли пользователь системным пользователем Discord.
+
+</details>
+<details>
+<summary>User {executor} - Пользователь который выполнил действие</summary>
+
+{executor} - Часто используется в контексте того пользователя который нажал например на кнопку **принять**, или **отклонить**.
+Как это работает? `User {executor}` наследует класс `User` что означает что он имеет абсолютно такие же поля что и `User`.
+Но как я отделяю `User {executor}` от `User`? Все просто!
+`User {executor}` и подобные модификаторы которые наследуют базовый модификатор в данном случае `User`
+добавляют свою изюминку в названия каждой строки модификатора.
+Как к примеру `User {executor}` добавляет префикс `executor-` заместо `user-`.
+Пример: в `User` будет `{user-id}` а в `User {executor}` будет `{executor-id}`.
+Все очень просто, просто нужно заменить `user-` на `executor-`.
+По этому я не буду дублировать сюда все 100500 модификаторов `User` а просто сделаю несколько примеров.
+<br><br>
+`{executor-display-name}` - `[string]`, Имя пользователя отображаемое в профиле.
+<br><br>
+`{executor-id}` - `[string]`, Id пользователя.
+<br><br>
+`{executor-static-avatar-x[256]}` - `[url | NullImg]`, Статичный аватар пользователя.
+
 </details>
 <details>
 <summary>Guild - Гильдия</summary>
 
 ### Все доступные типы guild banner:
-[shield](https://discord.com/api/guilds/81384788765712384/widget.png?style=shield), 
-[banner1](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner1), 
-[banner2](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner2), 
-[banner3](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner3), 
+[shield](https://discord.com/api/guilds/81384788765712384/widget.png?style=shield),
+[banner1](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner1),
+[banner2](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner2),
+[banner3](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner3),
 [banner4](https://discord.com/api/guilds/81384788765712384/widget.png?style=banner4)
 <br><br><br>
 `{guild-name}` - `[int]`, Названия гильдии.
@@ -134,6 +155,7 @@
 `{guild-application}` - `[✅ | ❌]`, Создана ли эта гильдия с помощью бота Discord?
 <br><br>
 `{guild-available}` - `[✅ | ❌]`, Смог ли бот получить доступ к этой гильдии.
+
 </details>
 <details>
 <summary>Member - Участник сервера</summary>
@@ -180,6 +202,25 @@
 <br><br>
 `{member-pending}` - `[✅ | ❌]`, Прошел ли пользователь начальное меню при заходе в гильдию, если такое иметься.
 
+</details>
+<details>
+<summary>Member {executor} - Участник сервера который выполнил деиствие</summary>
+
+{executor} - Часто используется в контексте того пользователя который нажал например на кнопку **принять**, или **отклонить**.
+Как это работает? `Member {executor}` наследует класс `Member` что означает что он имеет абсолютно такие же поля что и `Member`.
+Но как я отделяю `Member {executor}` от `Member`? Все просто!
+`Member {executor}` и подобные модификаторы которые наследуют базовый модификатор в данном случае `Member`
+добавляют свою изюминку в названия каждой строки модификатора.
+Как к примеру `Member {executor}` добавляет префикс `executor-` заместо `member-`.
+Пример: в `Member` будет `{member-id}` а в `Member {executor}` будет `{executor-id}`.
+Все очень просто, просто нужно заменить `member-` на `executor-`.
+По этому я не буду дублировать сюда все 100500 модификаторов `Member` а просто сделаю несколько примеров.
+<br><br>
+`{executor-nickname}` - `[string]`, Имя пользователя в гильдии.
+<br><br>
+`{executor-id}` - `[string]`, Id пользователя в гильдии, (такое же как и обычное Id).
+<br><br>
+`{executor-mention}` - `[string]`, Упоминания пользователя в формате `<@{executorMemberId}>`.
 </details>
 <details>
 <summary>Bot - Сам бот</summary>
